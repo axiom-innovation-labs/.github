@@ -28,10 +28,10 @@ axiom-innovation-labs
 ├── 3 · AGENTS .......................... topic:agents
 │   └── axiom-ops ........ /agents/harness · /agents/context (7 Jarvis + Contexto de Animações)
 ├── 4 · FOUNDATIONS ..................... topic:foundations
-│   ├── axiom-foundations  /mobile-expo · /react-web · /java-docker · /terraform-infra · /motion-playbook
+│   ├── axiom-foundations  /mobile-expo · /react-web · /node-api · /java-docker · /terraform-infra · /motion-playbook
 │   └── axiom-mobile-starter (template Expo)
 └── 5 · TOOLS ........................... topic:tools
-    └── post-studio ...... posts e screenshots de loja (Satori)
+    └── axiom-tools ...... /post-studio · /video-studio (frontend + backend) · /utils
 ```
 
 Filtre a lista de repositórios pelos topics: [products](https://github.com/orgs/axiom-innovation-labs/repositories?q=topic%3Aproducts) · [labs](https://github.com/orgs/axiom-innovation-labs/repositories?q=topic%3Alabs) · [agents](https://github.com/orgs/axiom-innovation-labs/repositories?q=topic%3Aagents) · [foundations](https://github.com/orgs/axiom-innovation-labs/repositories?q=topic%3Afoundations) · [tools](https://github.com/orgs/axiom-innovation-labs/repositories?q=topic%3Atools)
@@ -42,11 +42,11 @@ Cada produto é **um monorepo**: `landing/` (Next.js na Vercel, Root Directory =
 
 | Produto | O que resolve | Repo | Site | Status |
 |---|---|---|---|---|
-| **Norte Finanças** | Inteligência financeira para solteiros e casais: 50/30/20, Módulo Casal e Open Finance (Pluggy) | [norte](https://github.com/axiom-innovation-labs/norte) | [site](https://norte-landing-seven.vercel.app) | 🟢 Golden Master (Sprint atual) |
-| **Kinetix Fit** | Treino e nutrição com scanner de refeição por IA | [kinetix](https://github.com/axiom-innovation-labs/kinetix) | [site](https://kinetix-landing-kappa.vercel.app) | 🟡 MVP, replica o padrão do Norte |
-| **Arremate AI** | Auditoria de editais de leilão de imóveis com IA | [arremate](https://github.com/axiom-innovation-labs/arremate) | [site](https://arremate-ai-landing.vercel.app) | 🟡 MVP, replica o padrão do Norte |
+| **Norte Finanças** | App para organizar salário, gastos e contas de casal sem planilha | [norte](https://github.com/axiom-innovation-labs/norte) | [site](https://norte-landing-seven.vercel.app) | 🟢 Golden Master (Sprint atual) |
+| **Kinetix Fit** | App de treino, dieta por foto com IA e gestão de alunos para personal trainers | [kinetix](https://github.com/axiom-innovation-labs/kinetix) | [site](https://kinetix-landing-kappa.vercel.app) | 🟡 MVP, replica o padrão do Norte |
+| **Arremate AI** | Plataforma de leilões de imóveis com auditoria de editais e copiloto por voz | [arremate](https://github.com/axiom-innovation-labs/arremate) | [site](https://arremate-ai-landing.vercel.app) | 🟡 MVP, replica o padrão do Norte |
 
-Os repositórios antigos `*-landing` e `*-mobile` (topic `legacy`) ficam só até a Vercel apontar para os monorepos; depois saem.
+Cada monorepo é Web/Landing (topic `lead-gen`) + App mobile (`react-native`, `expo`).
 
 **Institucional:** [axiom-software](https://github.com/axiom-innovation-labs/axiom-software) é o site [www.useaxiom.cloud](https://www.useaxiom.cloud).
 
@@ -65,7 +65,7 @@ Os repositórios antigos `*-landing` e `*-mobile` (topic `legacy`) ficam só at�
 | `/agents/context/motion-and-animations.md` | Contexto de Animações: receitas de motion por produto, tour interativo e regras de performance |
 | `infra/axiom-office-local` | Escritório local Paperclip/Habblaud |
 
-Os repositórios `jarvis-*` estão arquivados (topic `legacy`): o conteúdo já está em `/agents/context` na `main`.
+As personas que viviam nos antigos repositórios `jarvis-*` estão em `/agents/context`, na `main`.
 
 ## 4 · Foundations
 
@@ -75,15 +75,21 @@ Os repositórios `jarvis-*` estão arquivados (topic `legacy`): o conteúdo já 
 |---|---|
 | `/mobile-expo` | Guia do [axiom-mobile-starter](https://github.com/axiom-innovation-labs/axiom-mobile-starter) (Expo 58 + Supabase + RevenueCat/Stripe) |
 | `/react-web` | React + Vite com Clean Architecture e Atomic Design (`dragon_community`) |
+| `/node-api` | API Node.js + TypeScript: Fastify, Zod (env e entradas), Pino, Vitest e Docker multi-stage |
 | `/java-docker` | Java 21 + Spring Boot + Flyway + Docker multi-stage (`desafio-votacao-fullstack`) |
 | `/terraform-infra` | AWS EC2 + RDS + S3/CloudFront + SSM, com diagrama de arquitetura |
 | `/motion-playbook` | Snippets de motion das landings e do onboarding Duolingo + **`interactive-tour/`** (walkthrough com spotlight do `desafio-votacao-fullstack`) |
 
 ## 5 · Tools
 
-| Repo | Papel |
+[axiom-tools](https://github.com/axiom-innovation-labs/axiom-tools) junta os motores internos que produzem o conteúdo dos produtos:
+
+| Pasta | Papel |
 |---|---|
-| [post-studio](https://github.com/axiom-innovation-labs/post-studio) | Posts, carrosséis e screenshots de loja gerados com Satori |
+| `/post-studio` | Posts, carrosséis e screenshots de loja gerados com Satori |
+| `/video-studio/frontend` | Interface do motor de vídeos automáticos (produto, formato 9:16 · 4:5 · 16:9, duração, estilo, roteiro e fila de render) |
+| `/video-studio/backend` | API do motor de vídeo (Node.js, a escrever; base: `axiom-foundations/node-api`) |
+| `/utils` | CLIs e scripts compartilhados |
 
 ## Stack
 

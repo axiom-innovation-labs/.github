@@ -29,12 +29,12 @@ Do zero ao primeiro PR em uma tarde.
   ```bash
   cd services/axiom-agent-harness && uv sync && uv run pytest
   ```
-- **Foundations** (`axiom-foundations`): Golden Templates. Comece um projeto novo copiando a pasta certa (`react-web`, `java-docker`, `terraform-infra`) ou usando o `axiom-mobile-starter` como template. Animações e tour de onboarding saem do `motion-playbook/`.
+- **Foundations** (`axiom-foundations`): Golden Templates. Comece um projeto novo copiando a pasta certa (`react-web`, `node-api`, `java-docker`, `terraform-infra`) ou usando o `axiom-mobile-starter` como template. Animações e tour de onboarding saem do `motion-playbook/`.
   ```bash
   cd motion-playbook && npm install && npm run check
   ```
 - **Labs** (`rota-porto`): produto paralelo (3D/360° para corretores). Mesmo fluxo de PR, fora da Sprint do Norte.
-- **Tools** (`post-studio`): geração de posts e screenshots de loja.
+- **Tools** (`axiom-tools`): `post-studio/` (posts e screenshots de loja), `video-studio/` (motor de vídeos automáticos) e `utils/`.
 
 Os 5 blocos (Products, Labs, Agents, Foundations, Tools) estão no [perfil da org](https://github.com/axiom-innovation-labs). Filtre os repositórios pelos topics `products`, `labs`, `agents`, `foundations` e `tools`.
 
