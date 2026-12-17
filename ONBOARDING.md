@@ -25,10 +25,18 @@ Do zero ao primeiro PR em uma tarde.
   pnpm install && cp .env.example .env && pnpm start
   ```
   Peça ao mantenedor as chaves públicas do Supabase de desenvolvimento. Chave secreta nunca vai para a máquina de quem contribui.
-- **Operação** (`axiom-ops`): Agent Harness em FastAPI.
+- **Agents** (`axiom-ops`): Agent Harness em FastAPI e personas em `agents/context/`.
   ```bash
   cd services/axiom-agent-harness && uv sync && uv run pytest
   ```
+- **Foundations** (`axiom-foundations`): Golden Templates. Comece um projeto novo copiando a pasta certa (`react-web`, `java-docker`, `terraform-infra`) ou usando o `axiom-mobile-starter` como template. Animações e tour de onboarding saem do `motion-playbook/`.
+  ```bash
+  cd motion-playbook && npm install && npm run check
+  ```
+- **Labs** (`rota-porto`): produto paralelo (3D/360° para corretores). Mesmo fluxo de PR, fora da Sprint do Norte.
+- **Tools** (`post-studio`): geração de posts e screenshots de loja.
+
+Os 5 blocos (Products, Labs, Agents, Foundations, Tools) estão no [perfil da org](https://github.com/axiom-innovation-labs). Filtre os repositórios pelos topics `products`, `labs`, `agents`, `foundations` e `tools`.
 
 ## 3. Como o código é organizado
 
