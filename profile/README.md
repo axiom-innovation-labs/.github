@@ -19,9 +19,9 @@ A Axiom constrói apps de assinatura para nichos que ainda resolvem tudo na plan
 ```
 axiom-innovation-labs
 ├── 1 · PRODUCTS (Core SaaS) ............ topic:products
-│   ├── Norte Finanças ... norte-landing · norte-mobile        (Golden Master)
-│   ├── Kinetix Fit ...... kinetix-landing · kinetix-mobile
-│   ├── Arremate AI ...... arremate-ai-landing · arremate-mobile
+│   ├── norte ............ /landing · /mobile   Norte Finanças (Golden Master)
+│   ├── kinetix .......... /landing · /mobile   Kinetix Fit
+│   ├── arremate ......... /landing · /mobile   Arremate AI
 │   └── Institucional .... axiom-software (useaxiom.cloud)
 ├── 2 · LABS / Produtos Paralelos ....... topic:labs
 │   └── rota-porto ....... Visualização 3D de plantas & Tour 360°
@@ -38,11 +38,15 @@ Filtre a lista de repositórios pelos topics: [products](https://github.com/orgs
 
 ## 1 · Products (Core SaaS)
 
-| Produto | O que resolve | Landing | App | Status |
+Cada produto é **um monorepo**: `landing/` (Next.js na Vercel, Root Directory = `landing`) e `mobile/` (Expo), com o histórico dos repositórios antigos preservado.
+
+| Produto | O que resolve | Repo | Site | Status |
 |---|---|---|---|---|
-| **Norte Finanças** | Inteligência financeira para solteiros e casais: 50/30/20, Módulo Casal e Open Finance (Pluggy) | [norte-landing](https://github.com/axiom-innovation-labs/norte-landing) · [site](https://norte-landing-seven.vercel.app) | [norte-mobile](https://github.com/axiom-innovation-labs/norte-mobile) | 🟢 Golden Master (Sprint atual) |
-| **Kinetix Fit** | Treino e nutrição com scanner de refeição por IA | [kinetix-landing](https://github.com/axiom-innovation-labs/kinetix-landing) · [site](https://kinetix-landing-kappa.vercel.app) | [kinetix-mobile](https://github.com/axiom-innovation-labs/kinetix-mobile) | 🟡 MVP, replica o padrão do Norte |
-| **Arremate AI** | Auditoria de editais de leilão de imóveis com IA | [arremate-ai-landing](https://github.com/axiom-innovation-labs/arremate-ai-landing) · [site](https://arremate-ai-landing.vercel.app) | [arremate-mobile](https://github.com/axiom-innovation-labs/arremate-mobile) | 🟡 MVP, replica o padrão do Norte |
+| **Norte Finanças** | Inteligência financeira para solteiros e casais: 50/30/20, Módulo Casal e Open Finance (Pluggy) | [norte](https://github.com/axiom-innovation-labs/norte) | [site](https://norte-landing-seven.vercel.app) | 🟢 Golden Master (Sprint atual) |
+| **Kinetix Fit** | Treino e nutrição com scanner de refeição por IA | [kinetix](https://github.com/axiom-innovation-labs/kinetix) | [site](https://kinetix-landing-kappa.vercel.app) | 🟡 MVP, replica o padrão do Norte |
+| **Arremate AI** | Auditoria de editais de leilão de imóveis com IA | [arremate](https://github.com/axiom-innovation-labs/arremate) | [site](https://arremate-ai-landing.vercel.app) | 🟡 MVP, replica o padrão do Norte |
+
+Os repositórios antigos `*-landing` e `*-mobile` (topic `legacy`) ficam só até a Vercel apontar para os monorepos; depois saem.
 
 **Institucional:** [axiom-software](https://github.com/axiom-innovation-labs/axiom-software) é o site [www.useaxiom.cloud](https://www.useaxiom.cloud).
 
@@ -61,7 +65,7 @@ Filtre a lista de repositórios pelos topics: [products](https://github.com/orgs
 | `/agents/context/motion-and-animations.md` | Contexto de Animações: receitas de motion por produto, tour interativo e regras de performance |
 | `infra/axiom-office-local` | Escritório local Paperclip/Habblaud |
 
-Os repositórios `jarvis-*` são legado (topic `legacy`): o conteúdo já foi migrado para `/agents/context`.
+Os repositórios `jarvis-*` estão arquivados (topic `legacy`): o conteúdo já está em `/agents/context` na `main`.
 
 ## 4 · Foundations
 

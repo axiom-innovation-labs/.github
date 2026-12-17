@@ -16,11 +16,11 @@ Do zero ao primeiro PR em uma tarde.
 
 ## 2. Escolha onde começar
 
-- **Landing** (`*-landing`, `axiom-software`): Next.js + Tailwind 4 + Framer Motion.
+- **Landing** (`<produto>/landing`, `axiom-software`): Next.js + Tailwind 4 + Framer Motion.
   ```bash
   npm install && cp .env.example .env.local && npm run dev   # http://localhost:3000
   ```
-- **App mobile** (`*-mobile`): Expo Router + NativeWind + Supabase.
+- **App mobile** (`<produto>/mobile`): Expo Router + NativeWind + Supabase.
   ```bash
   pnpm install && cp .env.example .env && pnpm start
   ```
